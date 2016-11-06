@@ -2,13 +2,12 @@
 
 namespace Kanboard\Core\ExternalTask;
 
-use Exception;
-
 /**
  * Class AccessForbiddenException
  *
  * @package Kanboard\Core\ExternalTask
+ * @author  Frederic Guillot
  */
-class AccessForbiddenException extends Exception
+class AccessForbiddenException extends ExternalTaskException
 {
 }
